@@ -1,0 +1,16 @@
+AuditLogger.class
+AssignOfficerPage$1.class
+SensorReadingsPage.class
+SensorReadingsPage$1.class
+ViewAssignmentsPage.class
+UpdateStatusPage.class
+SearchAlertsPage.class
+AlertsPage.class
+AlertsPage$1.class
+com\mycompany\bordersecuritysystem\BorderSecuritySystem.class
+SensorsPage.class
+DataLoader.class
+AssignOfficerPage.class
+Dashboard.class
+ZoneMonitoringPage.class
+ReportsPage.class
